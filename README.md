@@ -8,6 +8,9 @@ Portafolio web (sitio estático) del CV de **César Luis Viña Bonillo**, Ingeni
 - `styles.css` — estilos, diseño responsive y tema claro/oscuro.
 - `script.js` — menú móvil, cambio de tema y animaciones.
 - `assets/CV_Cesar_Vina.pdf` — CV descargable.
+- `assets/og-image.png` — imagen para compartir en redes (Open Graph, 1200×630).
+- `assets/favicon.svg` + `favicon-32.png` / `favicon-16.png` / `apple-touch-icon.png` — iconos del sitio.
+- `robots.txt` y `sitemap.xml` — indexación en buscadores.
 - `render.yaml` — configuración de despliegue en Render (sitio estático).
 
 ## Desarrollo local
@@ -42,3 +45,11 @@ Cada `push` a la rama `main` vuelve a desplegar automáticamente.
 
 - Actualiza enlaces de LinkedIn/GitHub en `index.html` (sección Contacto).
 - Reemplaza `assets/CV_Cesar_Vina.pdf` cuando actualices tu currículum.
+- Si cambias el dominio, actualiza `canonical`, `og:url`, `og:image`, `twitter:image`, `robots.txt` y `sitemap.xml`.
+- Al publicar cambios de contenido, actualiza la fecha `<lastmod>` en `sitemap.xml` y regenera `assets/og-image.png` si cambia el titular.
+
+## SEO y publicación
+
+- La imagen Open Graph (`assets/og-image.png`, 1200×630) se muestra al compartir el enlace en WhatsApp, LinkedIn, X y Facebook.
+- `sitemap.xml` y `robots.txt` se publican en la raíz del sitio.
+- Verifica la vista previa social con [OpenGraph.xyz](https://www.opengraph.xyz/) o el [Sharing Debugger de LinkedIn](https://www.linkedin.com/post-inspector/) después de desplegar.
